@@ -1,8 +1,8 @@
 {
     "name": "nuvio",
-    "version": "1.1.39-1",
+    "version": "1.1.40-1",
     "version_counter": 0,
     "hashes": {
-        "sha256": "e7c06e3ea0af7044d7511154a2705d0bd5a216c8f6c53cb675fec270f110f969"
+        "sha256": "93f58f22d062add8732364f8ea4c8d97077bc825dbc165d0f1015e13e8b8d775"
     }
 }
