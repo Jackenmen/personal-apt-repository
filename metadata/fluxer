@@ -1,8 +1,8 @@
 {
     "name": "fluxer",
-    "version": "2026.1124.64728",
+    "version": "2026.1129.234430",
     "version_counter": 0,
     "hashes": {
-        "sha256": "d4e50ed34d616ed65c71a953a3aeb3cdd302a782e47810e36aff60cd7b961768"
+        "sha256": "28ff3f9fb55714916242a39481538fff110484794b23451a658cd3c0951fab2d"
     }
 }
