@@ -1,8 +1,8 @@
 {
     "name": "spotube",
-    "version": "6.0.0",
-    "version_counter": 2,
+    "version": "6.1.0",
+    "version_counter": 0,
     "hashes": {
-        "sha256": "09537bcb1c752b8992b57444c0286f2ed2d4b3ab67cb4a83b08a7b247413b34f"
+        "sha256": "8233314950bcbf57ba81fbd139eb4f12eb6e97ee66b68d4d2ca8c2a053e8797e"
     }
 }
