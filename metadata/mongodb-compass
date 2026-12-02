@@ -1,8 +1,8 @@
 {
     "name": "mongodb-compass",
-    "version": "1.53.3",
+    "version": "1.53.4",
     "version_counter": 0,
     "hashes": {
-        "sha256": "001cec66bfdfb708eef264542786ed0eefc13e51b36270b93cc5e71f987ba3fe"
+        "sha256": "df78df5a30ac37512877036b1bf27a9f2e4bf58dea4f117304e9ae4be605552e"
     }
 }
