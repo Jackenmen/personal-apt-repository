@@ -1,8 +1,8 @@
 {
     "name": "r-clone-manager",
-    "version": "0.3.7",
+    "version": "0.3.8",
     "version_counter": 0,
     "hashes": {
-        "sha256": "a66a3c28b3566722c2c0806c077f2a43793e4f95241bd7df88d53d9189028be1"
+        "sha256": "2ecef85124efed7dbbdc69f88ea4f9f0e419557c09a6662c9d51ad1dae7c9b2a"
     }
 }
