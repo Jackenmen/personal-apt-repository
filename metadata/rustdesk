@@ -1,8 +1,8 @@
 {
     "name": "rustdesk",
-    "version": "1.5.4",
+    "version": "1.5.5",
     "version_counter": 0,
     "hashes": {
-        "sha256": "a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696"
+        "sha256": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f"
     }
 }
