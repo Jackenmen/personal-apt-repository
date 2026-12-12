@@ -81,7 +81,7 @@ packages:
       repository: Zarestia-Dev/rclone-manager
       asset_name_pattern: -linux-x64\.deb$
 
-  rclone-ui:
+  rcui:
     type: github_release
     config:
       repository: rclone/rclone-ui
