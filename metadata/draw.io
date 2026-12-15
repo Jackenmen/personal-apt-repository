@@ -1,8 +1,8 @@
 {
     "name": "draw.io",
-    "version": "32.8.0",
+    "version": "32.8.8",
     "version_counter": 0,
     "hashes": {
-        "sha256": "4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e"
+        "sha256": "7860ada2c05ae432295a837f361876e16a54c674ecef9d089aa55825b3093ab5"
     }
 }
