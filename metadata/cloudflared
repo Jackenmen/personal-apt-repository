@@ -1,8 +1,8 @@
 {
     "name": "cloudflared",
-    "version": "2026.12.1",
+    "version": "2026.12.2",
     "version_counter": 0,
     "hashes": {
-        "sha256": "cccb00ab64ad6363f43acad755f37a167dd4942e7fe51de6e9d35f2d1afa1be0"
+        "sha256": "a260a36f2ca67f64f71c8cdfda0e1c7a5c8bc32c6da0bb186f4a3e4481a11ac9"
     }
 }
