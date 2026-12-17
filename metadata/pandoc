@@ -1,8 +1,8 @@
 {
     "name": "pandoc",
-    "version": "3.14-1",
+    "version": "3.15-1",
     "version_counter": 0,
     "hashes": {
-        "sha256": "dedb81f20345b76d7168ba551d90abceb707977fece789a79874094fe3833915"
+        "sha256": "8cb01c687bb34322bbd52e8f159ef91132cba729030f047ffcb4a9cc8b2f35e4"
     }
 }
