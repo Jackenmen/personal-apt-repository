@@ -1,8 +1,8 @@
 {
     "name": "discord",
-    "version": "1.0.175",
+    "version": "1.0.176",
     "version_counter": 0,
     "hashes": {
-        "sha256": "7c9215f74ac08f015a206b467b28b9f34fc41900746806a3638ab2ace51d58e1"
+        "sha256": "732a5141ef8f2f05aeff5e9809c4ddfd6b4ca9b137bcb92369ac86247e6fce42"
     }
 }
