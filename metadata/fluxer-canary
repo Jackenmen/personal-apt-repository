@@ -1,8 +1,8 @@
 {
     "name": "fluxer-canary",
-    "version": "2026.1220.72013",
+    "version": "2026.1220.144423",
     "version_counter": 0,
     "hashes": {
-        "sha256": "dfd91aabf330668ec93c06c7d148cb425444bc2b0d05e8978bb458c64b076a60"
+        "sha256": "15c8c613913bd85cc9bf46c4210acea2cc7b3172ed7037666dd14d4fc6c96253"
     }
 }
