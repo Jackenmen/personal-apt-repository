@@ -1,8 +1,8 @@
 {
     "name": "activitywatch",
-    "version": "1:0.14.4",
+    "version": "1:0.14.5",
     "version_counter": 0,
     "hashes": {
-        "sha256": "7fc24eb74a9de455853e247110e2cd178350b61bef0da72ddd21942640682487"
+        "sha256": "0f6ac5f76ef9b3b5ef2a6d544f236879ef52528d72236d2ec70fcffd3af0b2b6"
     }
 }
