@@ -1,8 +1,8 @@
 {
     "name": "webos-dev-manager",
-    "version": "1.99.21",
+    "version": "1.99.22",
     "version_counter": 0,
     "hashes": {
-        "sha256": "9ecbe5052281ec5c1544ec19f202e9d5f30e5a1bebc35b80354031d2abb98c35"
+        "sha256": "c7cf8248f0daa078f9be577834c8c9693934dbfbeb3dd733d7f426431ae717d4"
     }
 }
